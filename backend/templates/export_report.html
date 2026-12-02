@@ -1,0 +1,12 @@
+<html>
+<body style="font-family: Arial, sans-serif;">
+  <h2>Your Trekking History</h2>
+  <p>Hi {{ user.name }}, your requested export is attached as a CSV file.</p>
+  <p>Total bookings: <b>{{ bookings|length }}</b></p>
+  <ul>
+    {% for b in bookings %}
+    <li>{{ b.trek.name }} - {{ b.status }} ({{ b.trek.start_date.isoformat() }} to {{ b.trek.end_date.isoformat() }})</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

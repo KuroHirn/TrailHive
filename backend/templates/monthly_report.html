@@ -1,0 +1,17 @@
+<html>
+<body style="font-family: Arial, sans-serif;">
+  <h2>Monthly Trekking Activity Report - {{ month_label }}</h2>
+  <p>Treks conducted: <b>{{ treks_conducted }}</b></p>
+  <p>Users who took part: <b>{{ participants }}</b></p>
+  <h3>Popular treks (most participants first)</h3>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr><th>Trek</th><th>Participants</th></tr>
+    {% for t in popular %}
+    <tr><td>{{ t.name }}</td><td>{{ t.bookings }}</td></tr>
+    {% endfor %}
+  </table>
+  {% if popular|length == 0 %}
+  <p>No trek was completed in this month.</p>
+  {% endif %}
+</body>
+</html>

@@ -1,0 +1,11 @@
+__pycache__/
+instance/
+env/
+booking_history_*.csv
+node_modules/
+dist/
+.env
+*.db
+celerybeat-schedule*
+*.pyc
+.vscode/
